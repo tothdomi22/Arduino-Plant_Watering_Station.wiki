@@ -1,4 +1,4 @@
-# My menu
+# Menü
 ## Fejlesztési dokumentáció
 * [Megismerkedés az Arduinoval][1]
 * [Szükséges alkatrészek][2]
@@ -10,7 +10,7 @@
 * [Adatok vizuális megjelenítése][8]
 * [Push notification][9]
 ## Felhasználói útmutató
-* [Arduino beüzemlése][10]
+* [Felhasználói útmutató][10]
 
 
 [1]: https://github.com/tothdomi22/Arduino-Plant_Watering_Station/wiki/1.-Megismerked%C3%A9s-az-Arduinoval
@@ -22,5 +22,5 @@
 [7]: https://github.com/tothdomi22/Arduino-Plant_Watering_Station/wiki/8.-Adatok-vizu%C3%A1lis-megjelen%C3%ADt%C3%A9se
 [8]: https://github.com/tothdomi22/Arduino-Plant_Watering_Station/wiki/8.-Adatok-vizu%C3%A1lis-megjelen%C3%ADt%C3%A9se
 [9]: https://github.com/tothdomi22/Arduino-Plant_Watering_Station/wiki/9.-Push-notification
-[10]
+[10]: https://github.com/tothdomi22/Arduino-Plant_Watering_Station/wiki/Felhaszn%C3%A1l%C3%B3i-%C3%BAtmutat%C3%B3
 
