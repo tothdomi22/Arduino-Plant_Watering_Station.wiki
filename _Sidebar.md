@@ -1,5 +1,6 @@
 # My menu
 * [Home][home]
+## Használati útmutató
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
